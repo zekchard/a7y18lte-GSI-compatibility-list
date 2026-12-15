@@ -8,6 +8,15 @@ codenamed a7y18lte
 - Specific model tested is the SM-A750GN/DS
 - NFC and fingerprint sensors are broken on my A750 so I cant test them
 
+## Issues
+
+| Specific to:            | Issue                                                                                                                                               |
+| ----------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| OnyxROM vendor          | Bluetooth audio connects but does not forward any audio stream                                                                                      |
+| TreeUI and stock vendor | Setting screen lock on any Android 12 or newer GSI results in a soft bootloop                                                                       |
+| Any vendor              | Turning on `Enable all access to all cameras` in `Treble settings` -> `Samsung settings` seems to make anything Webview and/or camera related crash |
+| Any vendor              | Haptics does not function                                                                                                                           |
+
 ## Tested GSIs with [OnyxROM](https://xdaforums.com/t/rom-15-one-ui-7-0-a750f-fn-g-gn-onyxrom-7-0-0-for-galaxy-a7-2018.4810748) vendor+kernel
 
 Any nonworking GSIs on Onyx reboots back to recovery mode unless stated
@@ -58,11 +67,3 @@ otherwise
 | 16 QPR0         | crDroid MisterZtr-based (Lost-Entrepreneur439/crDroid-gsi-MisterZtr-based) | [20260623-bVN4-v12.11](https://github.com/Lost-Entrepreneur439/crDroid-gsi-MisterZtr-based/releases/tag/12.11) | yes!                  |                                                                                                                                                           |
 | 16 QPR0         | Project Sakura (Doze-off/ProjectSakura_gsi)                                | [VANILLA-20260406](https://github.com/Doze-off/ProjectSakura_gsi/releases/tag/2026-04-06)                      | yes!                  |                                                                                                                                                           |
 | 13              | Evolution X 7.6 (ponces/treble_build_evo)                                  | [vndklite-20230216](https://github.com/ponces/treble_build_evo/releases/tag/v2023.02.16)                       | yes!                  | 7.9.7 is too big to fit on stock partition scheme                                                                                                         |
-
-## Issues
-
-| Specific to:            | Issue                                                                                                                                        |
-| ----------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| OnyxROM vendor          | Bluetooth audio does not work                                                                                                                |
-| TreeUI and stock vendor | Setting screen lock on any Android 12 or newer GSI results in a soft bootloop                                                                |
-| Any vendor              | Turning on `Enable all access to all cameras` in Treble settings -> Samsung settings seems to make anything Webview and camera related crash |
